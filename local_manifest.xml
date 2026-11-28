@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Device Trees -->
+  <project name="romiyusnandar/device_sony_tama-common" path="device/sony/tama-common" remote="github" revision="lineage-20/4.19" />
+  <project name="romiyusnandar/device_sony_akari" path="device/sony/akari" remote="github" revision="lineage-20/4.19" />
+
+  <!-- Vendor Trees -->
+  <project name="romiyusnandar/vendor_sony_tama-common" path="vendor/sony/tama-common" remote="github" revision="lineage-20/4.19" />
+  <project name="romiyusnandar/vendor_sony_akari" path="vendor/sony/akari" remote="github" revision="lineage-20/4.19" />
+
+  <!-- Kernel 4.19 (non-dynamic) -->
+  <project name="romiyusnandar/kernel-sony-akari-4.19" path="kernel/sony/sdm845" remote="github" revision="lineage-20/4.19" />
+
+  <!-- Hardware -->
+  <project name="LineageOS/android_hardware_sony_SonyOpenTelephony" path="hardware/sony/SonyOpenTelephony" remote="github" revision="lineage-20" />
+</manifest>

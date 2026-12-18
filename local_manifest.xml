@@ -24,7 +24,7 @@
     <project path="hardware/dolby" name="android_hardware_dolby" remote="romz" revision="lineage-24.0" />
 
     <!-- Kernel -->
-    <project path="kernel/xiaomi/sm8250" name="android_kernel_xiaomi_sm8250" remote="romz" revision="lineage-24.0" />
+    <project path="kernel/xiaomi/sm8250" name="android_kernel_xiaomi_sm8250" remote="romz" revision="lineage-24.0" sync-s="true" />
 
     <!-- GameBar -->
     <project path="packages/apps/GameBar" name="android_packages_apps_GameBar" remote="Tsaritsa-Prjkt" revision="lineage-24.0" />

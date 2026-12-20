@@ -6,6 +6,8 @@
 
     <remove-project name="ShinkaiProject/android_packages_apps_DolbyAtmos"
                 path="packages/apps/DolbyAtmos" />
+    <!-- Lineage -->
+    <project path="device/lineage/atv" name="LineageOS/android_device_lineage_atv" revision="lineage-24.0" />
 
     <!-- Device -->
     <project path="device/xiaomi/alioth" name="android_device_xiaomi_alioth" remote="romz" revision="lineage-24.0-shinkai" />
@@ -33,4 +35,6 @@
 
     <!-- Key -->
     <project path="vendor/private/keys" name="vendor_priv_keys" remote="romz" revision="main" />
+    <project path="vendor/lineage-priv/keys" name="vendor_priv_keys" remote="romz" revision="main" />
+
 </manifest>

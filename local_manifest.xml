@@ -3,7 +3,7 @@
     <remote name="Tsaritsa-Prjkt" fetch="https://github.com/Tsaritsa-Prjkt" />
     <remote name="skenakun" fetch="https://gitea.com/skenakun" />
     <remote name="romz" fetch="https://github.com/romiyusnandar" />
-    <remote name="lineage" fetch="https://github.com/lineageos/" />
+    <remote name="lineage" fetch="https://github.com/" />
 
     <remove-project name="ShinkaiProject/android_packages_apps_DolbyAtmos"
                 path="packages/apps/DolbyAtmos" />

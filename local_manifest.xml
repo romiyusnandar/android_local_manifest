@@ -3,11 +3,12 @@
     <remote name="Tsaritsa-Prjkt" fetch="https://github.com/Tsaritsa-Prjkt" />
     <remote name="skenakun" fetch="https://gitea.com/skenakun" />
     <remote name="romz" fetch="https://github.com/romiyusnandar" />
+    <remote name="lineage" fetch="https://github.com/lineageos/" />
 
     <remove-project name="ShinkaiProject/android_packages_apps_DolbyAtmos"
                 path="packages/apps/DolbyAtmos" />
     <!-- Lineage -->
-    <project path="device/lineage/atv" name="LineageOS/android_device_lineage_atv" revision="lineage-24.0" />
+    <project path="device/lineage/atv" name="LineageOS/android_device_lineage_atv" remote="lineage" revision="lineage-24.0" />
 
     <!-- Device -->
     <project path="device/xiaomi/alioth" name="android_device_xiaomi_alioth" remote="romz" revision="lineage-24.0-shinkai" />
